@@ -1,11 +1,13 @@
 # Gloucester Wrestling Attendance System
 
-A simple sign-in system for wrestlers to mark their attendance at practice sessions. This system uses Google Sheets and Google Apps Script to make it easy for athletes to check in quickly.
+A simple QR-code-based sign-in system for wrestlers to mark their attendance at practice sessions. This system uses Google Sheets and Google Apps Script to make it easy for athletes to check in quickly.
+
+Scroll to the bottom for screenshots and sample images.
 
 ## What This Does
 
 When wrestlers arrive at practice, they can:
-1. Open a web page on their phone or tablet
+1. Scan a QR code on their phone or tablet to open the sign-in page
 2. Select their name from a dropdown list
 3. Tap "Sign In"
 4. Their attendance is automatically recorded in a Google Sheet
@@ -39,7 +41,7 @@ To use this system, you need:
 1. **Create a Google Form** for wrestler registration
    - Add fields for "Athlete First Name" and "Athlete Last Name"
    - Link the form to a new Google Sheet (Google Forms does this automatically)
-   - Share the form with wrestlers to collect registrations
+   - Share the form with wrestlers to collect registrations (see example social media post image with QR code)
 
 2. **Add the code files**
    - In your Google Sheet, go to Extensions > Apps Script
@@ -55,9 +57,9 @@ To use this system, you need:
 
 4. **Share the URL via QR code**
    - Create a QR code that links to your deployed web app URL
-   - Display the QR code at the practice location (e.g., on a poster at the entrance)
+   - Display the QR code at the practice location (see Attendance QR code printout PDF for example)
    - Wrestlers simply scan the QR code with their phone camera to open the sign-in page
-   - This makes it quick and easy—no typing required!
+   - This makes it quick and easy. No typing required!
 
 ## Customization
 
@@ -78,3 +80,19 @@ The web page is branded for Gloucester Wrestling with navy blue and gold colors.
 
 - `Index.html` - The web page that wrestlers see when they sign in
 - `Code.gs` - The backend code that handles reading names and recording attendance
+
+## Screenshots
+
+### Registration (social media example)
+This is an example of the social media image I created to promote the registration form. The QR code (in the real image) links to the Google Form for wrestler registration.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/QR-Attendance/RegistrationQR_social-media.png)
+
+### Google Sheets File
+These images show the Google Sheet that's connected to the Google Form. I renamed the default "Form Responses" sheet to "Registrations" for clarity.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/QR-Attendance/Sheets_Registrations.jpg)
+![](https://github.com/Gambone-Automation/portfolio/blob/main/QR-Attendance/Sheets_Attendance.jpg)
+
+### Attendance Sign-in Page
+This screenshot shows the Attendance/Sign-In page that wrestlers see when they scan the QR code.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/QR-Attendance/Attendance_screenshot.jpg)
+
