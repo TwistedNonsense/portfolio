@@ -6,6 +6,8 @@ A fully automated system that processes incoming emails, extracts structured dat
 
 Built using **Google Apps Script** and **Google Sheets**, this solution eliminates manual data entry by turning unstructured email content into actionable, structured records.
 
+**Scroll to the bottom to see screenshots!**
+
 ---
 
 ## The Problem
@@ -92,3 +94,26 @@ The result is a reliable, hands-off pipeline from **email â†’ structured data â†
 This system reduces manual data entry, improves data accuracy, and ensures that important information is captured and acted on immediately.
 
 In short: it turns messy inbox workflows into clean, reliable data pipelines.
+
+## Screenshots
+
+This is an example of some inbound emails located in the Gmail inbox. One is an example from a website contact form, another is an example of a common consumer inquiry, and the third is an example of an "unhelpful" consumer inquiry that doesn't provide much useful information.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/Email-Automation/Gmail-Inbox.png)
+
+This screenshot shows the Google Sheet that the emails are processed into. The sheet is organized by columns that correspond to the extracted data from the emails.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/Email-Automation/GSheets_Parsed.png)
+
+This screenshot shows the Processing Log tab of the GSheets file, which tracks the status of each email processing attempt.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/Email-Automation/GSheets_ProcessingLog.png)
+
+This screenshot shows the Apps Script editor where the email processing script is configured and managed.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/Email-Automation/AppsScript_processed.png)
+
+This screenshot shows the Summary tab of the GSheets file, which provides a friendly overview of the processed emails and their status.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/Email-Automation/GSheets_Summary.png)
+
+This screenshot shows the custom HTML modal that lets the user add, edit, or remove new fields for data extraction. 
+![](https://github.com/Gambone-Automation/portfolio/blob/main/Email-Automation/modal_FieldManager.png)
+
+This screenshot shows the custom HTML modal that lets the user configure the extraction rules for each field.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/Email-Automation/modal_ExtractionRulesEditor.png)
