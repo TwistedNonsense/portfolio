@@ -58,7 +58,7 @@ From the GUI you can:
 
 The generated CSV files will appear in the chosen folder.
 
-![](https://github.com/Gambone-Automation/portfolio/blob/main/MockDataGen_GUI.png)
+![](https://github.com/Gambone-Automation/portfolio/blob/main/MockTeamDataGenerator/MockDataGen_GUI.png)
 
 ### Command Line
 Each generator can also be run directly. For ex:
