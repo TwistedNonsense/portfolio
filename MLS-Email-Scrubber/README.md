@@ -81,10 +81,10 @@ To clear the MLS Data and MLS Cleaned sheets (keeping headers):
 
 ## Screenshots
 Dashboard, very simple. No frills. This was quick & dirty, but it works, and could be polished up later if needed.
-![](https://github.com/Gambone-Automation/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_dashboard.jpg)
+![](https://github.com/TwistedNonsense/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_dashboard.jpg)
 
 MLS Data. This is how the MSL export looks when it's imported into Google Sheets.
-![](https://github.com/Gambone-Automation/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_MLS.jpg)
+![](https://github.com/TwistedNonsense/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_MLS.jpg)
 
 Blacklist, very simple 2-column sheet with basic instructions. 
-![](https://github.com/Gambone-Automation/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_blacklist.jpg)
+![](https://github.com/TwistedNonsense/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_blacklist.jpg)

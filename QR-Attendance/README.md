@@ -2,7 +2,7 @@
 
 A simple QR-code-based sign-in system for wrestlers to mark their attendance at practice sessions. This system uses Google Sheets and Google Apps Script to make it easy for athletes to check in quickly.
 
-Scroll to the bottom for screenshots and sample images.
+**Scroll to the bottom for screenshots and sample images.**
 
 ## What This Does
 
@@ -85,14 +85,13 @@ The web page is branded for Gloucester Wrestling with navy blue and gold colors.
 
 ### Registration (social media example)
 This is an example of the social media image I created to promote the registration form. The QR code (in the real image) links to the Google Form for wrestler registration.
-![](https://github.com/Gambone-Automation/portfolio/blob/main/QR-Attendance/RegistrationQR_social-media.png)
+![](https://github.com/TwistedNonsense/portfolio/blob/main/QR-Attendance/RegistrationQR_social-media.png)
 
 ### Google Sheets File
 These images show the Google Sheet that's connected to the Google Form. I renamed the default "Form Responses" sheet to "Registrations" for clarity.
-![](https://github.com/Gambone-Automation/portfolio/blob/main/QR-Attendance/Sheets_Registrations.jpg)
-![](https://github.com/Gambone-Automation/portfolio/blob/main/QR-Attendance/Sheets_Attendance.jpg)
+![](https://github.com/TwistedNonsense/portfolio/blob/main/QR-Attendance/Sheets_Registrations.jpg)
+![](https://github.com/TwistedNonsense/portfolio/blob/main/QR-Attendance/Sheets_Attendance.jpg)
 
 ### Attendance Sign-in Page
 This screenshot shows the Attendance/Sign-In page that wrestlers see when they scan the QR code.
-![](https://github.com/Gambone-Automation/portfolio/blob/main/QR-Attendance/Attendance_screenshot.jpg)
-
+![](https://github.com/TwistedNonsense/portfolio/blob/main/QR-Attendance/Attendance_screenshot.jpg)
