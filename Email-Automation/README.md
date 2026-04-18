@@ -75,12 +75,6 @@ The result is a reliable, hands-off pipeline from **email → structured data �
 
 ---
 
-## Screenshots
-
-*(Add screenshots showing: incoming email → processed data in Google Sheets → logs/status tracking)*
-
----
-
 ## Tech Stack
 
 * Google Apps Script
