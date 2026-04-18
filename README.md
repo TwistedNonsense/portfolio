@@ -21,6 +21,16 @@ The focus is on building systems that:
 
 ---
 
+## How to Navigate This Repository
+Each project is contained in its own folder and includes:
+- A dedicated README explaining the problem and solution  
+- Screenshots or example inputs/outputs  
+- Relevant (sanitized) source code  
+
+Projects are designed to be reviewed quickly, with a focus on clarity and real-world applicability.
+
+---
+
 ## Project Examples
 
 ### 📩 Email Automation & Data Extraction System
@@ -105,17 +115,7 @@ Short one-line description of what it does.
 
 ---
 
-## How to Navigate This Repository
-Each project is contained in its own folder and includes:
-- A dedicated README explaining the problem and solution  
-- Screenshots or example inputs/outputs  
-- Relevant (sanitized) source code  
-
-Projects are designed to be reviewed quickly, with a focus on clarity and real-world applicability.
-
----
-
-## Technologies Used
+## Technologies Used in These Examples
 - Python  
 - Google Apps Script  
 - REST APIs  

@@ -2,6 +2,8 @@
 
 A **Google Sheets** & **Apps Script** feature that scrubs MLS (Multiple Listing Service) data by removing entries with blacklisted email addresses or domains.
 
+**Scroll to the bottom for screenshots.**
+
 ## Overview
 
 This tool is designed for real estate professionals who need to filter MLS contact data. It scans email addresses in your MLS data and removes any entries that match a configurable blacklist of specific emails or entire domains.
@@ -77,6 +79,12 @@ To clear the MLS Data and MLS Cleaned sheets (keeping headers):
 - **Whitespace Handling**: Leading/trailing whitespace is trimmed automatically
 - **Logging**: Detailed logs are written to the Dashboard sheet starting at row 15
 
-## License
+## Screenshots
+Dashboard, very simple. No frills. This was quick & dirty, but it works, and could be polished up later if needed.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_dashboard.jpg)
 
-This project is provided as-is for real estate professionals to manage their MLS data filtering needs.
+MLS Data. This is how the MSL export looks when it's imported into Google Sheets.
+![](https://github.com/Gambone-Automation/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_MLS.jpg)
+
+Blacklist, very simple 2-column sheet with basic instructions. 
+![](https://github.com/Gambone-Automation/portfolio/blob/main/MLS-Email-Scrubber/MLS-Scrub_blacklist.jpg)
