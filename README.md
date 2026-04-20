@@ -33,6 +33,20 @@ Projects are designed to be reviewed quickly, with a focus on clarity and real-w
 
 ## Project Examples
 
+### APA Dues Tracker
+A full-featured web application for managing American Poolplayers Association (APA) league operations, including dues tracking, team management, session automation, and financial reporting.
+
+**Key Highlights:**
+- Track weekly dues for all teams across divisions and sessions  
+- Record payments with multiple methods (cash, check, digital, etc.)  
+- Apply automatic credits (bye weeks, MVP awards)  
+- Prevent duplicate payment entries  
+- Maintain full payment history and audit trail  
+
+📁 [`APA-Dues-Tracker/`](./APA-Dues-Tracker/)
+
+---
+
 ### 📩 Email Automation & Data Extraction System
 Transforms unstructured email content into structured, usable data automatically.
 
