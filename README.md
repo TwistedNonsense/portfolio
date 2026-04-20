@@ -33,7 +33,7 @@ Projects are designed to be reviewed quickly, with a focus on clarity and real-w
 
 ## Project Examples
 
-### APA Dues Tracker
+### 🎱 APA Dues Tracker
 A full-featured web application for managing American Poolplayers Association (APA) league operations, including dues tracking, team management, session automation, and financial reporting.
 
 **Key Highlights:**
@@ -47,7 +47,7 @@ A full-featured web application for managing American Poolplayers Association (A
 
 ---
 
-### Bout Builder
+### 🤼‍♂️ Bout Builder
 A comprehensive workflow engine for managing complex, real-world event logistics for youth wrestling leagues, including team management, event scheduling, match preparation, and venue coordination. 
 
 **Key Highlights:**
