@@ -47,6 +47,17 @@ A full-featured web application for managing American Poolplayers Association (A
 
 ---
 
+### Bout Builder
+A comprehensive workflow engine for managing complex, real-world event logistics for youth wrestling leagues, including team management, event scheduling, match preparation, and venue coordination. 
+
+**Key Highlights:**
+- Multi-faceted system designed for use by multiple users with different roles and permissions
+- Structured, scalable, user-focused, operationally effective
+
+📁 [`BoutBuilder/`](./BoutBuilder/)
+
+---
+
 ### 📩 Email Automation & Data Extraction System
 Transforms unstructured email content into structured, usable data automatically.
 
