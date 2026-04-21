@@ -152,8 +152,6 @@ Short one-line description of what it does.
 
 -->
 
----
-
 ## Technologies Used in These Examples
 - Python  
 - Google Apps Script  
@@ -171,7 +169,7 @@ These examples are adapted from real-world implementations and have been simplif
 ## Summary
 This portfolio demonstrates one of my core capabilities:
 
-_Building systems that replace manual work with reliable automation._
+_Building customized systems that replace manual work with reliable automation._
 
 Not experiments. Not theory.  
 Practical solutions that solve real operational problems.
