@@ -2,6 +2,8 @@
 
 A full-stack web application for managing youth wrestling leagues, tournaments, and match operations. Bout Builder is designed to replace fragmented, manual workflows with a structured, scalable system.
 
+Bout Builder is the frontend for wrestling league management. It is designed to be used in conjunction with **[Mat Assignments](https://github.com/TwistedNonsense/portfolio/LiveMatAssignments)**, which provides seamless real-time event operations for managing wrestling tournaments.
+
 **_Scroll to the bottom for screenshots!_**
 
 ---

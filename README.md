@@ -58,6 +58,20 @@ A comprehensive workflow engine for managing complex, real-world event logistics
 
 ---
 
+### 🏋️‍♂️ Mat Assignments
+A real-time event operations platform for managing wrestling tournaments, designed to provide live visibility, centralized control, and seamless coordination between event staff and attendees.
+
+**Key Highlights:**
+- A **live public interface** for attendees (no login required)
+- A **centralized admin console** for tournament directors
+- **Real-time synchronization** with upstream event data (Bout Builder)
+
+The system is designed to operate reliably in fast-paced, high-noise environments where information must be instantly accessible and constantly updated.
+
+📁 [`LiveMatAssignments/`](./LiveMatAssignments/)
+
+---
+
 ### 📩 Email Automation & Data Extraction System
 Transforms unstructured email content into structured, usable data automatically.
 
