@@ -2,7 +2,7 @@
 
 A real-time event operations platform for managing wrestling tournaments, designed to provide live visibility, centralized control, and seamless coordination between event staff and attendees.
 
-Built as a companion system to **[Bout Builder](https://github.com/TwistedNonsense/portfolio/BoutBuilder)**, Mat Assignments focuses on the execution layer of live events, where timing, clarity, and accuracy are critical.
+Built as a companion system to **[Bout Builder](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/README.md)**, Mat Assignments focuses on the execution layer of live events, where timing, clarity, and accuracy are critical.
 
 **_Scroll to the bottom to see screenshots!_**
 
@@ -152,7 +152,7 @@ It showcases the ability to design and build:
 ## Screenshots
 
 **IDE Screenshot**
-![](https://github.com/TwistedNonsense/portfolio/blob/main/LiveMatAssignments/Screenshots/BBMA_IDE.jpg)
+![](https://github.com/TwistedNonsense/portfolio/blob/main/LiveMatAssignments/Screenshots/BBMA_IDE.png)
 
 ### Admin Control Interface
 
@@ -177,6 +177,7 @@ It showcases the ability to design and build:
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/LiveMatAssignments/Screenshots/BBMA_public-mats.jpg)
 
 **Mats Queue (mobile)**
+
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/LiveMatAssignments/Screenshots/BBMA_public-mats-mobile.jpg)
 
 **Roster (desktop)**
@@ -192,4 +193,5 @@ It showcases the ability to design and build:
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/LiveMatAssignments/Screenshots/BBMA_public-search.jpg)
 
 **Search (mobile)**
+
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/LiveMatAssignments/Screenshots/BBMA_public-search-mobile.jpg)

@@ -2,7 +2,7 @@
 
 A full-stack web application for managing youth wrestling leagues, tournaments, and match operations. Bout Builder is designed to replace fragmented, manual workflows with a structured, scalable system.
 
-Bout Builder is the frontend for wrestling league management. It is designed to be used in conjunction with **[Mat Assignments](https://github.com/TwistedNonsense/portfolio/LiveMatAssignments)**, which provides seamless real-time event operations for managing wrestling tournaments.
+Bout Builder is the frontend for wrestling league management. It is designed to be used in conjunction with **[Mat Assignments](https://github.com/TwistedNonsense/portfolio/blob/main/LiveMatAssignments/README.md)**, which provides seamless real-time event operations for managing wrestling tournaments.
 
 **_Scroll to the bottom for screenshots!_**
 
@@ -133,29 +133,29 @@ It demonstrates the ability to design and build systems that are:
 
 ## Screenshots
 
-Coach Dashboard
+**Coach Dashboard**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-Dash.jpg)  
 
-Team Roster
+**Team Roster**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-Roster.jpg)
 
-Edit Wrestler
+**Edit Wrestler**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-EditWrestler.jpg)
 
-Events List
+**Events List**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-EventsList.jpg)
 
-Event Details
+**Event Details**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-EventDetails.jpg)
 
-Match Preparation
+**Match Preparation**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-MatchPrep.jpg)
 
-Bout List
+**Bout List**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-BoutList.jpg)
 
-Handbouts
+**Handbouts**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-Handbouts.jpg)
 
-Venue Details
+**Venue Details**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/BoutBuilder/Screenshots/BB-Venue.jpg)

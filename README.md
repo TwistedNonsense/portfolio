@@ -47,7 +47,7 @@ A full-featured web application for managing American Poolplayers Association (A
 
 ---
 
-### 🤼‍♂️ Bout Builder
+### 🏋️‍♂️ Bout Builder
 A comprehensive workflow engine for managing complex, real-world event logistics for youth wrestling leagues, including team management, event scheduling, match preparation, and venue coordination. 
 
 **Key Highlights:**
@@ -58,7 +58,7 @@ A comprehensive workflow engine for managing complex, real-world event logistics
 
 ---
 
-### 🏋️‍♂️ Mat Assignments
+### 🤼‍♂️ Mat Assignments
 A real-time event operations platform for managing wrestling tournaments, designed to provide live visibility, centralized control, and seamless coordination between event staff and attendees.
 
 **Key Highlights:**
