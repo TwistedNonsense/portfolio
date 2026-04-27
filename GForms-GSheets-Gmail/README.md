@@ -169,7 +169,7 @@ Now, the entire process runs automatically.
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/GForms-GSheets-Gmail/FT_GForms.png)
 
 **Automatic email received by participants after the registration form is submitted**
-![](https://github.com/TwistedNonsense/portfolio/blob/main/GForms-GSheets-Gmail/FT_Gmail-desktop.png)
+![](https://github.com/TwistedNonsense/portfolio/blob/main/GForms-GSheets-Gmail/FT_Gmail-desktop.jpg)
 
 **Google Sheets 'Registrations' tab**
 ![](https://github.com/TwistedNonsense/portfolio/blob/main/GForms-GSheets-Gmail/FT_Sheets-Registrations.png)
