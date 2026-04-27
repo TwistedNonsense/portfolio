@@ -124,7 +124,7 @@ A lightweight system for tracking attendance using QR codes and mobile devices.
 
 ---
 
-### GForms to GSheets to Gmail (and back again)
+### 📝 GForms to GSheets to Gmail (and back again)
 Fully automated signup/registration system built using Apps Script, Google Sheets, Google Forms, and Gmail. 
 
 **Key Highlights:**
@@ -134,6 +134,8 @@ Fully automated signup/registration system built using Apps Script, Google Sheet
 - Each participant receives a customized email based on the registration form data
 - HTML button in email redirects to personalized prefilled Google Form
 - Submission of Google Form is automatically detected and reflected in Google Sheets
+
+📁 [`GForms-GSheets-Gmail`](./GForms-GSheets-Gmail/)
 
 ---
 
